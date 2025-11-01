@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Para el Hombre Más Maravilloso: Mi Jorge</title>
+    <style>
+        body {
+            font-family: 'Georgia', serif;
+            background: linear-gradient(135deg, #ffe6f2 0%, #f0f8ff 100%);
+            color: #4a4a4a;
+            margin: 0;
+            padding: 20px;
+            text-align: center;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 30px auto;
+            background-color: white;
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            border: 5px solid #ff69b4; /* Borde rosa fuerte */
+            position: relative;
+        }
+
+        .header {
+            font-size: 2.5em;
+            color: #ff1493; /* Rosa oscuro para el título */
+            margin-bottom: 20px;
+            text-shadow: 2px 2px 4px rgba(255, 105, 180, 0.5);
+            font-weight: bold;
+        }
+
+        .phrase-center {
+            font-size: 2em;
+            color: #8b0000; /* Rojo oscuro para la frase central */
+            margin: 30px 0;
+            padding: 15px;
+            background-color: #fff0f5; /* Rosa muy claro de fondo */
+            border-radius: 10px;
+            border: 2px dashed #ff69b4;
+            display: inline-block;
+            line-height: 1.2;
+        }
+
+        .letter-content {
+            text-align: left;
+            font-size: 1.1em;
+            line-height: 1.8;
+            margin-bottom: 30px;
+        }
+
+        .signature {
+            text-align: right;
+            margin-top: 40px;
+            font-style: italic;
+            font-weight: bold;
+            color: #ff69b4;
+        }
+
+        .heart {
+            color: #ff69b4;
+            font-size: 1.5em;
+            margin: 0 5px;
+            animation: pulse 1.5s infinite alternate;
+        }
+
+        @keyframes pulse {
+            from { transform: scale(1); }
+            to { transform: scale(1.1); }
+        }
+
+        .decoration {
+            margin: 20px 0;
+        }
+
+        .media-section {
+            margin-top: 50px;
+            padding-top: 20px;
+            border-top: 3px dashed #ff69b4;
+        }
+
+        .gallery {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 15px;
+            margin-bottom: 30px;
+        }
+
+        .gallery img, .gallery video {
+            width: 150px;
+            height: 150px;
+            object-fit: cover;
+            border: 4px solid #ff1493;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        .video-wrapper {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        .video-wrapper video {
+            width: 300px;
+            height: auto;
+        }
+    </style>
+</head>
+<body>
+
+    <audio id="background-music" loop>
+        <source src="iris de Goo Goo Dolls.mp3" type="audio/mp3">
+        Tu navegador no soporta la reproducción de audio.
+    </audio>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', (event) => {
+            const audio = document.getElementById('background-music');
+            
+            // Intento de reproducción automática.
+            // Los navegadores modernos pueden requerir un clic o toque del usuario para iniciar el audio.
+            audio.play().catch(error => {
+                console.log("La reproducción automática fue bloqueada:", error);
+                
+                // Muestra un mensaje/botón para que el usuario inicie la música
+                const instruction = document.createElement('div');
+                instruction.innerHTML = '🎶 Haz clic aquí para empezar la música 🎶';
+                instruction.style.cssText = 'cursor: pointer; padding: 10px; background-color: #ffc0cb; border-radius: 5px; margin-bottom: 20px;';
+                instruction.onclick = () => { 
+                    audio.play(); 
+                    instruction.remove(); 
+                };
+                document.body.insertBefore(instruction, document.querySelector('.container'));
+            });
+        });
+    </script>
+    
+    <div class="container">
+        <div class="decoration">
+            <span class="heart">💖</span><span class="heart">✨</span><span class="heart">🌟</span><span class="heart">💖</span>
+        </div>
+
+        <div class="phrase-center">
+            💖 Para el hombre más maravilloso, mi Jorge 💖
+        </div>
+
+        <div class="letter-content">
+            💖 Mi amor, mi hermoso Jorge:
+            <br><br>
+            Quería escribirte esto para decirte en palabras lo mucho que valoro tenerte en mi vida. Eres una persona tan linda en todos los sentidos, con un corazón enorme que ilumina cada uno de mis días.
+            <br><br>
+            Pero hay algo que quiero agradecerte especialmente: tu paciencia y tu infinita consideración. Sabes que a veces soy un terremoto. Que cuando me frustro o algo me molesta, me dan unos "berrinches" que podrían agotar a cualquiera.
+            <br><br>
+            Y, sin embargo, tú siempre estás ahí. No te asustas, no me juzgas ni me haces sentir mal por mis momentos de locura. Al contrario:
+            <ul>
+                <li>Eres considerado al entender que estoy pasando por un mal rato y me das la atencion, compresion que necesito. estoy agradecida con DIOS💖 por mandarme un hombre como tu. </li>
+                <li>Eres increíblemente paciente al esperar a que se me pase la tormenta, a veces solo ofreciéndome una sonrisa silencioso que lo cura todo.</li>
+                <li>Eres lindo al mirarme después de mi mal humor con ese cariño que me hace sentir amada en mis mejores y peores versiones.</li>
+            </ul>
+            Gracias, mi vida, por amar también esta parte de mí. Por enseñarme que está bien no ser perfecta y que tengo un refugio seguro en ti cuando el mundo me supera. Eres mi ancla y mi calma.
+            <br><br>
+            Te amo con toda mi alma, mi paciente y considerado Jorge.💖
+        </div>
+
+        <div class="signature">
+            Con todo mi amor <span class="heart">❤️</span>
+        </div>
+
+        <div class="media-section">
+            <div class="decoration">
+                <span class="heart">💖</span><span class="heart">💖</span><span class="heart">💖</span> Momentos Juntos <span class="heart">💖</span><span class="heart">💖</span><span class="heart">💖</span>
+            </div>
+
+            <div class="gallery">
+                <img src="noche.jpg" alt="Foto 1 de nosotros">
+                <img src="simon.jpg" alt="Foto 2 de nosotros">
+                <img src="amor mio.jpg" alt="Foto 3 de nosotros">
+                <img src="un año.jpg" alt="Foto 4 de nosotros">
+                <img src="una comida.jpg" alt="Foto 5 de nosotros">
+            </div>
+
+            <div class="video-wrapper">
+                <video controls>
+                    <source src="mi niño.mp4" type="video/mp4">
+                    Tu navegador no soporta el elemento de video.
+                </video>
+                <video controls>
+                    <source src="aniversario.mp4" type="video/mp4">
+                    Tu navegador no soporta el elemento de video.
+                </video>
+            </div>
+            
+            <div class="decoration">
+                <span class="heart">💖</span><span class="heart">✨</span><span class="heart">🌟</span><span class="heart">💖</span><span class="heart">✨</span><span class="heart">🌟</span><span class="heart">💖</span>
+            </div>
+        </div>
+
+    </div>
+</body>
+</html>
